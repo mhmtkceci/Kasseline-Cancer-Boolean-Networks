@@ -205,7 +205,7 @@ Formal proof verification establishes mathematical properties of the encoded for
 ## 📂 Repository Structure
 
 ```text
-ca-qca-cdcl-cancer-synthetic-lethality/
+Kasseline-Cancer-Boolean-Networks/
 │
 ├── README.md
 ├── LICENSE
@@ -313,7 +313,7 @@ If you use the experimental artifacts from this repository in your research, ple
   title = {CA-QCA-CDCL: Formal Analysis of Cancer Boolean
            Networks via SAT-Based Fixed-Point Enumeration},
   year = {2026},
-  url = {https://github.com/mhmtkceci/ca-qca-cdcl-cancer-synthetic-lethality}
+  url = {https://github.com/mhmtkceci/Kasseline-Cancer-Boolean-Networks}
 }
 ```
 
