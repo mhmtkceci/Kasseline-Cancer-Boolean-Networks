@@ -1,8 +1,5 @@
 # Synthetic Lethality Discovery in Cancer Boolean Networks via Custom CDCL SAT Solving (`CA_QCA_CDCL`)
 
-[![License](https://shields.io)](https://opensource.org)
-[![Solver](https://shields.io)](#)
-[![Proof Format](https://shields.io)](#)
 
 * **Author:** Mehmet Keçeci
 * **Date:** December 17, 2026
