@@ -35,10 +35,6 @@ By encoding parallel steady-state constraints for both **mutated tumor cells** a
 ## 📂 Repository Contents
 
 * **`*cancer_proofs.zip`**: Complete archive containing the generated DIMACS CNF instances (`c*_k*.cnf`), solver execution logs (`*.json`), and formal DRAT unsatisfiability proofs (`c*_k*.drat`).
-* **`scan_all_clean.py`**: Standalone Python encoder implementing:
-  * Shunting-yard Boolean expression parsing,
-  * Sequential counter cardinality constraints ($\le k$),
-  * Biological safety filters (`TSG` and `forbid_ko` protection).
 
 > **Note:** The core C++ source code of `CA_QCA_CDCL` (Kasseline) is withheld pending **SAT Competition 2027** submission.
 
