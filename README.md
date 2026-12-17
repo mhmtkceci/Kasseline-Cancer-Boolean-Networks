@@ -1,4 +1,4 @@
-# 🧬 CA-QCA-CDCL — Formal Analysis of Cancer Boolean Networks
+# CA-QCA-CDCL — Formal Analysis of Cancer Boolean Networks
 
 ### SAT-Based Fixed-Point Enumeration and Formal Verification Using Kasseline
 
