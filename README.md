@@ -147,25 +147,14 @@ These counts describe archived artifacts. Multiple certificates may correspond t
 
 ---
 
-## ⚙️ Solver Architecture
+⚙ Solver Overview
 
-### CA-QCA-CDCL (Kasseline)
 
-Kasseline is an independently developed experimental SAT-solving framework designed to investigate hybrid approaches to propositional satisfiability.
+Kasseline
 
-Its broader architecture explores:
-
-- Conflict-Driven Clause Learning (CDCL)
-- Structural Formula Analysis
-- Adaptive Search Strategies
-- Boolean Constraint Processing
-- Algebraic Reasoning
-- Specialized Search Engines
-- Proof-Producing SAT Solving
-- Independent Solution Verification
-
-The experimental archive also includes Kissat-related artifacts for comparative analysis.
-
+Kasseline is an independently developed experimental SAT solver designed for high-performance propositional satisfiability and formal verification tasks.
+Source Code & Architecture Availability
+The internal architecture and core C++ implementation of Kasseline are strictly withheld pending a planned SAT Competition 2027 submission. The published mathematical instances (CNF) and independently checkable proof certificates (DRAT/RUP) remain publicly available for verification.
 > **Source Code Availability**
 >
 > The core C++ implementation of Kasseline is currently withheld pending a planned SAT Competition 2027 submission. The published mathematical instances and archived certificates remain available for independent inspection.
